@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JXYX49TWRX.com.bereketbarkley.studyabroad"],
+        "components": [
+          { "/": "/join", "comment": "An invite to a group of friends" },
+          { "/": "/join/", "comment": "The same invite, as the website spells it" }
+        ]
+      }
+    ]
+  }
+}

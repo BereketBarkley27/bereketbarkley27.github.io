@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Only this page's own style, script, font and icon can load, and it can't send anything. If you change the style or the script, change its sha256 here too, or the browser ignores it. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7ssv7S7KdMxqlS9ulnB4g0M6S+gg9j3PYc2oZILQ6Pk='; style-src 'sha256-9QwNgPkHudES4jmLKRJ1OGurErnVB2EhJM/Nh/73K7w='; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Semester: a friend's invite</title>
+<meta property="og:title" content="Share weekends on Semester">
+<meta property="og:description" content="See which city you're each in every weekend abroad.">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<style>
+@font-face{font-family:Text;src:url(/BricolageGrotesque-Regular.ttf);font-display:swap}
+@font-face{font-family:Large;src:url(/BricolageGrotesque48pt-Light.ttf);font-display:swap}
+:root{--paper:#fff;--raised:#e3e3e6;--ink:#131316;--soft:#5b5b62;--live:#8f5300;color-scheme:light dark;-webkit-text-size-adjust:100%}
+@media(prefers-color-scheme:dark){:root{--paper:#0b0b0d;--raised:#2b2b30;--ink:#f6f6f7;--soft:#a6a6ad;--live:#ffb547}}
+/* On an iPhone the sizes follow the person's text setting. */
+@supports(-webkit-touch-callout:none){html{font:-apple-system-body}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Text,system-ui,sans-serif;font-size:1rem;line-height:1.45}
+main{max-width:30rem;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 20px max(28px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:12px}
+header img{width:40px;height:40px;border-radius:9px}
+.strip{position:relative;margin:34px 0 28px}
+.strip div{display:flex;gap:3px}
+.strip div+div{margin-top:3px}
+.strip i{flex:1;height:16px;border-radius:3px;background:var(--raised)}
+.strip .t{background:var(--ink)}
+/* The seventh of fifteen weekends, the next one. */
+.strip b{position:absolute;top:-8px;left:0;width:calc((100% - 42px)/15);height:3px;border-radius:2px;background:var(--live);transform:translateX(calc(600% + 18px))}
+@media(prefers-reduced-motion:no-preference){.strip b{animation:on .7s .15s cubic-bezier(.2,.7,.2,1) backwards}@keyframes on{from{transform:none}}}
+/* The biggest text setting would push long words off the side, so the title stops growing there. */
+h1{font:400 2.1rem/1.1 Large,Text,system-ui,sans-serif;font-size:min(2.1rem,max(12vw,1rem));margin:0 0 10px;text-wrap:balance}
+p,ol{margin:0}
+.soft{color:var(--soft)}
+ol{padding:0;margin-top:28px;list-style:none;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:min(2rem,44px);margin-bottom:16px}
+li::before{content:counter(step);position:absolute;left:0;color:var(--soft)}
+section{margin-top:28px}
+a{color:inherit;text-underline-offset:3px}
+.button{display:block;width:100%;min-height:50px;margin-top:12px;padding:12px 16px;border:0;border-radius:9px;background:var(--raised);color:var(--ink);font:inherit;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer}
+.button.main{background:var(--ink);color:var(--paper)}
+.button:active{opacity:.6}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+textarea{display:block;width:100%;margin-top:12px;padding:12px;border:0;border-radius:9px;background:var(--raised);color:var(--ink);font:inherit;resize:none}
+footer{margin-top:28px;font-size:.8rem;color:var(--soft)}
+footer a{display:inline-block;padding:12px 16px 12px 0}
+.paste,.broken{display:none}
+.has-key .paste,.no-key .broken{display:block}
+.no-key .again{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><img src="/icon.png" alt="" width="40" height="40"><span>Semester</span></header>
+
+<!-- Two people's weekends, the way the app draws them. Bright ones are trips. -->
+<div class="strip" aria-hidden="true"><b></b>
+<div><i></i><i class="t"></i><i></i><i></i><i class="t"></i><i></i><i class="t"></i><i></i><i></i><i class="t"></i><i></i><i></i><i class="t"></i><i></i><i></i></div>
+<div><i></i><i></i><i class="t"></i><i></i><i></i><i></i><i class="t"></i><i></i><i class="t"></i><i></i><i></i><i></i><i class="t"></i><i class="t"></i><i></i></div>
+</div>
+
+<h1>A friend wants to share weekends with you</h1>
+<p class="soft">Semester is an iPhone app for studying abroad. You see which city your friends are in each weekend, and they see yours.</p>
+
+<ol>
+<li>Get the app.
+<!-- APP STORE LINE. When the app is in the store, delete the "soon" line and take the comment marks off the link under it. Nothing else changes. -->
+<p class="soft">Coming to the App Store soon.</p>
+<!-- <a class="button main" href="https://apps.apple.com/app/id6851801172">Get Semester on the App Store</a> -->
+</li>
+<li class="again">Go back to your friend's message and tap the link again. It opens in the app.</li>
+<li class="broken">Ask your friend to send the invite again, then tap the whole link. This one is missing its key, the part after the # sign.</li>
+</ol>
+
+<section class="paste">
+<p>If you see this page again, copy the invite. Then open Friends in the app and tap Paste.</p>
+<button class="button" id="copy" type="button">Copy the invite</button>
+<p id="said" class="soft" role="status"></p>
+</section>
+
+<footer>
+<p>This page doesn't send your invite anywhere.</p>
+<a href="/semester-app/">Help</a><a href="/semester-app/privacy.html">Privacy</a>
+</footer>
+</main>
+<script>
+(function () {
+  var page = document.documentElement, button = document.getElementById("copy"), said = document.getElementById("said"), invite = "";
+
+  // The key stays in this page. Browsers never send the part after # to a website.
+  function read() {
+    var key = /^#([0-9a-f]{32})(?![0-9a-z])/i.exec(location.hash);
+    invite = key ? "semester:" + key[1].toLowerCase() : "";
+    page.className = invite ? "has-key" : "no-key";
+    button.textContent = "Copy the invite";
+    button.hidden = false;
+    said.textContent = "";
+    var old = document.querySelector("textarea");
+    if (old) old.remove();
+  }
+
+  function copied() {
+    button.textContent = "Copied";
+    said.textContent = "";
+  }
+
+  // Some apps' own browsers don't let a page copy, so the words are shown to copy by hand.
+  function byHand() {
+    var box = document.querySelector("textarea") || document.createElement("textarea");
+    box.readOnly = true;
+    box.rows = 2;
+    box.value = invite;
+    box.setAttribute("aria-label", "Your invite");
+    button.after(box);
+    box.focus();
+    box.select();
+    var done = false;
+    try { done = document.execCommand("copy"); } catch (e) {}
+    if (done) { box.remove(); button.focus(); copied(); return; }
+    button.hidden = true;
+    said.textContent = "Press and hold the words above, then tap Copy.";
+  }
+
+  button.addEventListener("click", function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(invite).then(copied, byHand);
+    else byHand();
+  });
+  addEventListener("hashchange", read);
+  read();
+})();
+</script>
+</body>
+</html>
